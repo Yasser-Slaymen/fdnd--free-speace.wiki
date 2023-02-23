@@ -26,8 +26,6 @@ Over het algemeen geven de resultaten aan dat het nieuwe ontwerp van de website 
 
 ## Feedback en de mening van gebruikers ( studenten eerste jaar) om het ontwerp en  site te verbeteren
 
-***
-
 Gebruikers hebben feedback gegeven over het nieuwe ontwerp van de website fdnd.nl. Er zijn enkele suggesties om het ontwerp te verbeteren, zoals het verbeteren van de vormgeving om een prachtige website te maken, het aanpassen van het logo vanwege samengedrukte afbeeldingen en het gebruik van meer ronde borders en schaduwen om elementen beter te laten uitkomen. Er zijn ook enkele contrast issues waarnaar gekeken kan worden.
 
 Sommige gebruikers hebben aangegeven dat de website er goed uitziet, maar er zijn ook enkele punten van kritiek. Er zijn enkele spelling- en zinsopbouwproblemen en sommige elementen zijn niet goed uitgelijnd of gecentreerd, waardoor ze onprofessioneel ogen.
