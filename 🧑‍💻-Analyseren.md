@@ -2,7 +2,6 @@
 
 ## Onderzoek
 
-***
 Ik heb onderzoek gedaan Om te bepalen of de website gemakkelijk te gebruiken is voor gebruikers (studenten van eerste jaar), heb ik gebruikers gevraagd om hun mening te geven over verschillende aspecten van de website.
 
 * Uit de resultaten blijkt dat alle gebruikers de nieuwe website eenvoudig in gebruik vinden. Dit is een positieve ontwikkeling, aangezien gebruiksvriendelijkheid een belangrijke factor is voor de ervaring van de gebruiker.
@@ -23,6 +22,9 @@ Tot slot vindt 63.6% van de gebruikers de website visueel niet aantrekkelijk, te
 ![Screenshot 2023-02-23 130548](https://user-images.githubusercontent.com/90189815/220901709-158feb81-9775-4161-9d20-ec1b19da2cb8.png)
 
 Over het algemeen geven de resultaten aan dat het nieuwe ontwerp van de website fdnd.nl over het algemeen goed wordt ontvangen door gebruikers en gemakkelijk in gebruik is. Er is echter nog ruimte voor verbetering, vooral op het gebied van de visuele aantrekkingskracht van de website en de organisatie van de inhoud.
+
+***
+
 
 ## Feedback en de mening van gebruikers ( studenten eerste jaar) om het ontwerp en  site te verbeteren
 
