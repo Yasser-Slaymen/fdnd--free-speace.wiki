@@ -1,7 +1,9 @@
+### nieuwe ontwerp van de website fdnd.nl is gebouwd met behulp van Next.js en Hyraph als CMS.
+
 ## Onderzoek
 
 ***
-Het nieuwe ontwerp van de website fdnd.nl is gebouwd met behulp van Next.js en Hyraph als CMS. Om te bepalen of de website gemakkelijk te gebruiken is voor gebruikers, heb ik gebruikers gevraagd om hun mening te geven over verschillende aspecten van de website.
+Ik heb onderzoek gedaan Om te bepalen of de website gemakkelijk te gebruiken is voor gebruikers (studenten van eerste jaar), heb ik gebruikers gevraagd om hun mening te geven over verschillende aspecten van de website.
 
 * Uit de resultaten blijkt dat alle gebruikers de nieuwe website eenvoudig in gebruik vinden. Dit is een positieve ontwikkeling, aangezien gebruiksvriendelijkheid een belangrijke factor is voor de ervaring van de gebruiker.
 
