@@ -23,3 +23,15 @@ Tot slot vindt 63.6% van de gebruikers de website visueel niet aantrekkelijk, te
 ![Screenshot 2023-02-23 130548](https://user-images.githubusercontent.com/90189815/220901709-158feb81-9775-4161-9d20-ec1b19da2cb8.png)
 
 Over het algemeen geven de resultaten aan dat het nieuwe ontwerp van de website fdnd.nl over het algemeen goed wordt ontvangen door gebruikers en gemakkelijk in gebruik is. Er is echter nog ruimte voor verbetering, vooral op het gebied van de visuele aantrekkingskracht van de website en de organisatie van de inhoud.
+
+## Feedback en de mening van gebruikers ( studenten eerste jaar) om het ontwerp en  site te verbeteren
+
+***
+
+Gebruikers hebben feedback gegeven over het nieuwe ontwerp van de website fdnd.nl. Er zijn enkele suggesties om het ontwerp te verbeteren, zoals het verbeteren van de vormgeving om een prachtige website te maken, het aanpassen van het logo vanwege samengedrukte afbeeldingen en het gebruik van meer ronde borders en schaduwen om elementen beter te laten uitkomen. Er zijn ook enkele contrast issues waarnaar gekeken kan worden.
+
+Sommige gebruikers hebben aangegeven dat de website er goed uitziet, maar er zijn ook enkele punten van kritiek. Er zijn enkele spelling- en zinsopbouwproblemen en sommige elementen zijn niet goed uitgelijnd of gecentreerd, waardoor ze onprofessioneel ogen.
+
+Andere gebruikers hebben feedback gegeven over de witruimte, de kleuren van de knoppen en de afbeeldingen op de website. Er zijn ook enkele opmerkingen over de logica van de dropdown-menus in de navbar en de consistentie van de witruimte.
+
+Over het algemeen lijkt het erop dat de nieuwe website van fdnd.nl gemakkelijk in gebruik is, maar er zijn nog enkele verbeteringen mogelijk om het ontwerp te verfijnen en te verbeteren. Het zou kunnen helpen om de feedback van de gebruikers te gebruiken om de website nog beter te maken. Door de feedback zorgvuldig te analyseren en te implementeren, kan de website worden omgezet in een professionele, aantrekkelijke en gebruiksvriendelijke website die aan de behoeften van de gebruikers voldoet.
