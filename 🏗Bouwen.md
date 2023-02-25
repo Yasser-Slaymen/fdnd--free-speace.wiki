@@ -9,36 +9,6 @@ Verder heb ik het headless CMS Hygraph gebruikt. Hierbij worden er maaltijden en
 * ### GraphQL Query
 Met behulp van de query heb ik de data kunnen ophalen vanuit het CMS.
 ```javascript
-
-      homeThirds  {
-                    id
-                    title
-                    img1 {
-                      url
-                    }
-                    primarytitle1
-                    richText1 {
-                      html
-                    }
-                    img2 {
-                      url
-                    }
-                    primarytitle2
-                    multiText2 {
-                      html
-                    }
-                    img3 {
-                      url
-                    }
-                    primarytitle3
-                    richText3 {
-                      html
-                    }
-                  }
-            
-
-```
-```javascript
   homeThirds  {
                     id
                     title
@@ -65,4 +35,13 @@ Met behulp van de query heb ik de data kunnen ophalen vanuit het CMS.
                     }
                   }
 
+```
+## Typescript
+Ook heb ik gebruik gemaakt van Typescript. Typescript is een programmeertaal die gemaakt is door Microsoft. Met behulp van Typescript, kan ik props types en interfaces meegeven, zodat de developer die mijn code leest weet wat voor een type de props zijn. Ook is Typescript erg handig om errors te voorkomen, zodat het developen van mijn project sneller gaat.
+```javascript
+interface LinknavProps {
+  link: string;
+  content: string;
+  className:string;
+}
 ```
