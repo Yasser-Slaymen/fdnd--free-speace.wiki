@@ -36,8 +36,8 @@ Andere gebruikers hebben feedback gegeven over de witruimte, de kleuren van de k
 
 Over het algemeen lijkt het erop dat de nieuwe website van fdnd.nl gemakkelijk in gebruik is, maar er zijn nog enkele verbeteringen mogelijk om het ontwerp te verfijnen en te verbeteren. Het zou kunnen helpen om de feedback van de gebruikers te gebruiken om de website nog beter te maken. Door de feedback zorgvuldig te analyseren en te implementeren, kan de website worden omgezet in een professionele, aantrekkelijke en gebruiksvriendelijke website die aan de behoeften van de gebruikers voldoet.
 ## Definition of Done
-Verder heb ik voor elke taak een Definition of Done beschreven. Hierbij wordt er duidelijk geschreven wanneer de taak definitief klaar is.
-> *  Het component is responsive
+Verder heb ik voor elke taak een Definition of Done beschreven. Hierbij wordt er duidelijk geschreven wanneer de taak definitief klaar is.> 
+*  Het component is responsive
 * Het component is getest (browser test & user test)
 * Het component volgt de style van het project
 
