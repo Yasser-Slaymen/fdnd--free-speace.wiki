@@ -9,7 +9,7 @@ Verder heb ik het headless CMS Hygraph gebruikt. Hierbij worden er maaltijden en
 * ### GraphQL Query
 Met behulp van de query heb ik de data kunnen ophalen vanuit het CMS.
 ```javascript
-       homeThirds {
+    {
                     id
                     title
                     img1 {
