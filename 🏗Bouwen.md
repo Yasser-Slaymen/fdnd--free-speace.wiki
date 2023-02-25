@@ -38,3 +38,31 @@ Met behulp van de query heb ik de data kunnen ophalen vanuit het CMS.
             
 
 ```
+```javascript
+  homeThirds  {
+                    id
+                    title
+                    img1 {
+                      url
+                    }
+                    primarytitle1
+                    richText1 {
+                      html
+                    }
+                    img2 {
+                      url
+                    }
+                    primarytitle2
+                    multiText2 {
+                      html
+                    }
+                    img3 {
+                      url
+                    }
+                    primarytitle3
+                    richText3 {
+                      html
+                    }
+                  }
+
+```
