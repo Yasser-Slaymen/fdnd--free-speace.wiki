@@ -24,6 +24,17 @@
 
 
 ## Analyseer mogelijke zaken die studenten fdnd mogelijk zoeken op de website fdnd.nl:
+Informatie over de opleidingen die worden aangeboden, inclusief de verschillende studierichtingen en specialisaties.
+Toegang tot studiemateriaal, zoals lesroosters, syllabi en opdrachten.
+Mogelijkheden om in contact te komen met docenten en medestudenten, bijvoorbeeld via online forums of chatfuncties.
+Informatie over stages en stageplaatsen, inclusief de eisen die hieraan gesteld worden en mogelijke stagebedrijven.
+Hulp bij het vinden van een baan na het afstuderen, bijvoorbeeld door middel van loopbaanadvies of het plaatsen van vacatures.
+Mogelijkheden voor extra scholing of bijscholing, zoals het volgen van cursussen of trainingen.
+Informatie over het studentenleven, zoals verenigingen, sportactiviteiten en culturele evenementen.
+Toegang tot faciliteiten zoals bibliotheken, studieruimtes en computerlokalen.
+Informatie over financiële zaken, zoals collegegeld, studiefinanciering en beurzen.
+Mogelijkheden om feedback te geven op de opleiding en de website, bijvoorbeeld via evaluaties en enquêtes.
+
 ## Onderzoek
 
 Ik heb onderzoek gedaan Om te bepalen of de website gemakkelijk te gebruiken is voor gebruikers (studenten van eerste jaar), heb ik gebruikers gevraagd om hun mening te geven over verschillende aspecten van de website.
