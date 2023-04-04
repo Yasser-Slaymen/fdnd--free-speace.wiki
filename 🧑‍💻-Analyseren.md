@@ -23,7 +23,7 @@
    verbeter de website voortdurend om ervoor te zorgen dat deze optimaal blijft werken en aantrekkelijk blijft voor gebruikers.
 
 
-
+## Analyseer mogelijke zaken die studenten fdnd mogelijk zoeken op de website fdnd.nl:
 ## Onderzoek
 
 Ik heb onderzoek gedaan Om te bepalen of de website gemakkelijk te gebruiken is voor gebruikers (studenten van eerste jaar), heb ik gebruikers gevraagd om hun mening te geven over verschillende aspecten van de website.
