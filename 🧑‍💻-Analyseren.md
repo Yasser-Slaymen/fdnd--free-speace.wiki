@@ -16,8 +16,8 @@
 5. Test de website grondig: Zorg ervoor dat je de website uitgebreid test op verschillende apparaten en browsers om ervoor te zorgen dat de website goed 
  werkt en er goed uitziet voor alle gebruikers.
 
-6.Optimaliseer de website voor zoekmachines: Door de website te optimaliseren voor zoekmachines, zal deze hoger worden weergegeven in de zoekresultaten. 
- Dit kan leiden tot meer verkeer naar de website.
+6. Optimaliseer de website voor zoekmachines: Door de website te optimaliseren voor zoekmachines, zal deze hoger worden weergegeven in de zoekresultaten. 
+   Dit kan leiden tot meer verkeer naar de website.
 
 7. Blijf leren en verbeteren: Als frontend developer is het belangrijk om op de hoogte te blijven van de laatste ontwikkelingen en trends. Blijf leren en 
    verbeter de website voortdurend om ervoor te zorgen dat deze optimaal blijft werken en aantrekkelijk blijft voor gebruikers.
