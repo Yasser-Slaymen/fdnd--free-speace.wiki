@@ -5,7 +5,8 @@
 
 2. Maak de website gebruiksvriendelijk: De website moet eenvoudig en intuïtief te gebruiken zijn voor de gebruiker. Zorg ervoor dat de navigatie duidelijk en logisch is, de pagina's snel laden en de inhoud gemakkelijk te vinden is.
 
-3. Ontwerp een aantrekkelijke en responsieve lay-out: Het ontwerp van de website moet professioneel en aantrekkelijk zijn. Zorg ervoor dat het ontwerp ook op mobiele apparaten goed werkt.
+3. Ontwerp een aantrekkelijke en responsieve lay-out: Het ontwerp van de website moet professioneel en aantrekkelijk zijn. Zorg ervoor dat het ontwerp 
+ ook op mobiele apparaten goed werkt.
 
 3. Maak gebruik van de nieuwste technologieën: Als frontend developer moet je op de hoogte zijn van de nieuwste technologieën en frameworks. Gebruik deze om de website te bouwen en te optimaliseren voor snelheid en gebruiksgemak.
 
