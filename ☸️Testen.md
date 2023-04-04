@@ -7,9 +7,9 @@ Opzich mooie website, ik zou even kijken naar kleur contrasten van bepaalde elem
 ### Ervarende user(b)
 Tekst opdelen in stukjes met bijvoorbeeld meer witruimte tussen verschillende tekstjes. Menu aandachtskleur misschien paars? Rood is heel heftig (alarmerend). Tekst in blokjes is goed, zorgt ervoor dat de zinnen niet te lang zijn. Belangrijke woorden binnen de tekst (van bijvoorbeeld mogelijke beroepen sectie)kun je dikgedrukt maken, zodat je makkelijker gericht kunt zoeken naar de informatie die je nodig hebt. Titels zijn goed duidelijk leesbaar. Woordje fdnd in menu kun je misschien veranderen naar het logo. Lange teksten > "lees meer" toevoegen.
 
-## Onderzoek
+## Live Teste(user test)
 
-Ik heb onderzoek gedaan Om te bepalen of de website gemakkelijk te gebruiken is voor gebruikers (studenten van eerste jaar), heb ik gebruikers gevraagd om hun mening te geven over verschillende aspecten van de website.
+Om te bepalen of de website gemakkelijk te gebruiken is voor gebruikers (studenten van het eerste jaar), heb ik hen gevraagd om hun mening te geven over verschillende aspecten van de website door deze live te testen.
 
 * Uit de resultaten blijkt dat alle gebruikers de nieuwe website eenvoudig in gebruik vinden. Dit is een positieve ontwikkeling, aangezien gebruiksvriendelijkheid een belangrijke factor is voor de ervaring van de gebruiker.
 
