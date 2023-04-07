@@ -5,4 +5,3 @@
 * ### [🔅Testen](https://github.com/Yasser-Slaymen/fdnd--free-speace/wiki/%E2%98%B8%EF%B8%8FTesten)
 * ### [🔅Integreren](https://github.com/Yasser-Slaymen/fdnd--free-speace/wiki/%F0%9F%8F%97Integreren)
 * ### [🎨 voordelen en nadelen van  Nextjs](https://github.com/Yasser-Slaymen/fdnd--free-speace/wiki/Onderzoek-Framework-Nextjs)
-* ## [🎨 Nextjs & TypeScript](https://github.com/Yasser-Slaymen/fdnd--free-speace/wiki/Framework-Nextjs-&-TypeScript)
