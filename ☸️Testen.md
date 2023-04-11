@@ -3,7 +3,8 @@ Tijdens de testfase heb ik een aantal dingen getest. Denk hierbij aan een Lighth
 ## Lighthouse
 ### Toegankelijkheidstest
 ![Screenshot (38)](https://user-images.githubusercontent.com/90189815/231291990-fed75461-3105-48d6-9970-3f0fe8d29602.png)
-##Tab-toegankelijkheidstest
+
+### Tab-toegankelijkheidstest
 Ik heb een Tab-toegankelijkheidstest uitgevoerd om te controleren of gebruikers gemakkelijk door de verschillende elementen van mijn website kunnen navigeren met alleen het toetsenbord. De testresultaten waren goed en er waren geen problemen met de toegankelijkheid via het toetsenbord.
 ## User test
 ### Ervarende user(a)
