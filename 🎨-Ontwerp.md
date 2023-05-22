@@ -8,6 +8,8 @@ Hier wilde ik de algemene structuur van de ontwerp bepalen. Waarop benomen de el
 ![WhatsApp Image 2023-04-30 at 12 52 45 PM](https://user-images.githubusercontent.com/90189815/235349968-69e134b6-40f1-4ec3-8128-a2a221f234f4.jpeg)
 ![WhatsApp Image 2023-04-30 at 12 52 46 PM](https://user-images.githubusercontent.com/90189815/235349975-fc63980c-0c5e-424f-8edc-e4164b42b65f.jpeg)
 ![WhatsApp Image 2023-04-30 at 12 52 45 PM (1)](https://user-images.githubusercontent.com/90189815/235349981-69ddb138-7403-4c86-a2b2-1ad0b8c067d8.jpeg)
+![WhatsApp Image 2023-05-22 at 11 26 18 AM](https://github.com/Yasser-Slaymen/fdnd--free-speace/assets/90189815/6f359de7-1eac-4262-bb49-9919b9e6868f)
+
 
 
 * ### figma prototype   [Link naar figma prototype](https://www.figma.com/file/d1AyHN0Ammr7BCyLKctoKp/opdracht-fdnd-project1-free-spece?node-id=0%3A1&t=prxecLiWvpgC8kfy-0):
